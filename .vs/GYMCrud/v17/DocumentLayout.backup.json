@@ -1,0 +1,127 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\source\\repos\\GYMCrud\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A091DD1D-6050-49BA-8A08-4A41C922DC30}|GYMCrud.csproj|c:\\users\\hp\\source\\repos\\gymcrud\\views\\gym\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A091DD1D-6050-49BA-8A08-4A41C922DC30}|GYMCrud.csproj|solutionrelative:views\\gym\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A091DD1D-6050-49BA-8A08-4A41C922DC30}|GYMCrud.csproj|c:\\users\\hp\\source\\repos\\gymcrud\\controllers\\gymcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A091DD1D-6050-49BA-8A08-4A41C922DC30}|GYMCrud.csproj|solutionrelative:controllers\\gymcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A091DD1D-6050-49BA-8A08-4A41C922DC30}|GYMCrud.csproj|c:\\users\\hp\\source\\repos\\gymcrud\\views\\gym\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A091DD1D-6050-49BA-8A08-4A41C922DC30}|GYMCrud.csproj|solutionrelative:views\\gym\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A091DD1D-6050-49BA-8A08-4A41C922DC30}|GYMCrud.csproj|c:\\users\\hp\\source\\repos\\gymcrud\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A091DD1D-6050-49BA-8A08-4A41C922DC30}|GYMCrud.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A091DD1D-6050-49BA-8A08-4A41C922DC30}|GYMCrud.csproj|c:\\users\\hp\\source\\repos\\gymcrud\\views\\gym\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A091DD1D-6050-49BA-8A08-4A41C922DC30}|GYMCrud.csproj|solutionrelative:views\\gym\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A091DD1D-6050-49BA-8A08-4A41C922DC30}|GYMCrud.csproj|c:\\users\\hp\\source\\repos\\gymcrud\\views\\gym\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A091DD1D-6050-49BA-8A08-4A41C922DC30}|GYMCrud.csproj|solutionrelative:views\\gym\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\GYMCrud\\Views\\Gym\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Gym\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\GYMCrud\\Views\\Gym\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Gym\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-15T10:47:13.978Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\GYMCrud\\Views\\Gym\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Gym\\Create.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\GYMCrud\\Views\\Gym\\Create.cshtml",
+              "RelativeToolTip": "Views\\Gym\\Create.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAmwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-15T11:14:33.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\GYMCrud\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\GYMCrud\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAABwAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T11:12:31.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\GYMCrud\\Views\\Gym\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Gym\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\GYMCrud\\Views\\Gym\\Index.cshtml",
+              "RelativeToolTip": "Views\\Gym\\Index.cshtml",
+              "ViewState": "AgIAADoAAAAAAAAAAAAmwG0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-15T10:31:46.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\GYMCrud\\Views\\Gym\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Gym\\Details.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\GYMCrud\\Views\\Gym\\Details.cshtml",
+              "RelativeToolTip": "Views\\Gym\\Details.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABAAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-15T10:28:04.66Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GymController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\GYMCrud\\Controllers\\GymController.cs",
+              "RelativeDocumentMoniker": "Controllers\\GymController.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\GYMCrud\\Controllers\\GymController.cs",
+              "RelativeToolTip": "Controllers\\GymController.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAAAEcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T09:50:44.635Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
